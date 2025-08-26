@@ -36,7 +36,7 @@ print(f"Cotação Atualizada. {datetime.now()}\nDólar: R${cotacao_dolar}\nEuro:
 '''
 git init
 git add .
-git commit -m "primeiro commit"
+git commit -m "segundo commit"
 git branch -M main 
 git remote add origin https://github.com/m-devito69/python-aulas.git
 git push -u origin origin/main
